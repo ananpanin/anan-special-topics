@@ -2,7 +2,7 @@
 const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
-const Task = require('./models/Task'); // ตรวจสอบว่าชื่อไฟล์ Task.js ถูกต้อง
+const Task = require('../models/Task')
 require('dotenv').config();
  
 const app = express();
